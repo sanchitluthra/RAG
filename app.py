@@ -10,6 +10,14 @@ import gradio as gr
 import logfire
 from dotenv import load_dotenv
 
+try:
+    import spaces
+    @spaces.GPU
+    def _zerogpu_init():
+        return "ready"
+except ImportError:
+    pass
+
 # Load environment variables
 load_dotenv()
 
