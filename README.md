@@ -1,3 +1,14 @@
+---
+title: My Rag App
+emoji: 🤖
+colorFrom: blue
+colorTo: indigo
+sdk: gradio
+sdk_version: "5.29.0"
+app_file: app.py
+pinned: false
+---
+
 # Enterprise Agentic RAG
 
 A production RAG system where a LangGraph agent decides whether to retrieve documents from a Qdrant vector database or answer from conversation memory, passes every query through a 4-gate guardrail layer, and routes all LLM calls through a Portkey gateway with caching, fallback, and retry — deployed as a Gradio chat UI on Hugging Face Spaces.
