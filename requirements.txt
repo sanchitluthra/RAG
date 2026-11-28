@@ -1,0 +1,31 @@
+# ==============================================================================
+# ENTERPRISE AGENTIC RAG — HF Spaces (Slim Deploy)
+# ==============================================================================
+# ONLY packages the running app actually imports. Evaluation tools
+# (deepeval, ragas, langfuse), document parsers (unstructured, pdfplumber),
+# and sentence-transformers are NOT needed at runtime.
+
+# --- Core ---
+python-dotenv
+numpy
+logfire
+
+# --- Gemini Embeddings ---
+google-generativeai
+langchain-google-genai
+
+# --- Vector DB & Reranking ---
+qdrant-client
+flashrank
+
+# --- LangChain / LangGraph ---
+langchain
+langgraph
+langchain-openai
+pydantic>=2.0.0
+
+# --- Guardrails (Groq client for PromptGuard) ---
+groq
+
+# --- LLM Gateway ---
+portkey-ai
